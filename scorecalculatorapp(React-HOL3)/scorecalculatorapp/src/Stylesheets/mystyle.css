@@ -1,0 +1,60 @@
+/* Styles for the Student Management Portal - Score Calculator */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 600px;
+  margin: 50px auto;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+  text-align: center;
+}
+
+h1 {
+  color: #2c3e50;
+  margin-bottom: 5px;
+}
+
+h2 {
+  color: #2980b9;
+  margin-top: 0;
+  margin-bottom: 25px;
+}
+
+.score-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.score-table tr {
+  border-bottom: 1px solid #dce1e7;
+}
+
+.score-table td {
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.label {
+  font-weight: bold;
+  color: #555555;
+  width: 50%;
+}
+
+.value {
+  color: #333333;
+}
+
+.average {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #27ae60;
+}
